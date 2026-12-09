@@ -75,34 +75,20 @@ def pattern10(n):
             print("*",end="")
         print()
 
-# def pattern11(n):
-#     for i in range(1,n+1):
-#         num  = i
-#         for j in range(num,i+1):
-#             print(num,end="")
-#         print()
-# n = int(input("Enter a value: "))
-# pattern11(n)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+def pattern11(n):
+    start = 1
+    for i in range(1,n+1):
+        for j in range(1,i+1):
+            print(start,end="")
+            start = 1 - start
+        print()
+         
+def pattern12(n):
+    start = 1
+    for i in range(1,n+1):
+        for j in range(1,i+1):
+            print(start,end=" ")
+            start += 1
+        print()   
+n = int(input("Enter a value: "))
+pattern12(n)
