@@ -90,5 +90,84 @@ def pattern12(n):
             print(start,end=" ")
             start += 1
         print()   
-n = int(input("Enter a value: "))
-pattern12(n)
+# n = int(input("Enter a value: "))
+# pattern12(n)
+
+#Q)count digit
+# num = int(input("Enter a value: "))
+# count = 0
+# while(num > 0):
+#     num % 10
+#     count+=1
+#     num = int(num/10)
+# print(count)
+
+#Q)Reverse a number
+# num = int(input("Enter a value: "))
+# while(num > 0):
+#     lastdigit = num % 10
+#     print(lastdigit,end="")
+#     num = int(num/10)
+
+#2nd method
+# num = int(input("Enter a value: "))
+# revNum = 0
+# while(num > 0):
+#     lastdigit = num % 10
+#     revNum = (revNum*10)+lastdigit
+#     num = int(num/10)
+# print(revNum)
+
+#Q)Palindrome Number
+# num = int(input("Enter a value: "))
+# dup = num
+# revNum = 0
+# while(num > 0):
+#     lastdigit = num % 10
+#     revNum = (revNum*10)+lastdigit
+#     num = int(num/10)
+# if dup == revNum:
+#     print("Yes")
+# else:
+#     print("No")
+
+#Q)Amstrong Number 
+# num = int(input("Enter a value: "))
+# dup = num
+# sum = 0
+# while(num > 0):
+#     lastdigit = num % 10
+#     sum = sum + lastdigit**3
+#     num = int(num/10)
+# if dup == sum:
+#     print("Yes")
+# else:
+#     print("No")
+
+#Q)Print all divisors
+num = int(input("Enter a number: "))
+for i in range(1,num+1):
+    if num % i == 0:
+        print(i,end=",")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
