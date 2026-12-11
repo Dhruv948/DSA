@@ -145,12 +145,22 @@ def pattern12(n):
 #     print("No")
 
 #Q)Print all divisors
-num = int(input("Enter a number: "))
-for i in range(1,num+1):
-    if num % i == 0:
-        print(i,end=",")
+# num = int(input("Enter a number: "))
+# for i in range(1,num+1):
+#     if num % i == 0:
+#         print(i,end=",")
 
+#Q)Prime numbers
+# num = int(input("Enter a value: "))
+# count = 0
+# for i in range(num,0,-1):
+#     if num % i == 0:
+#         count += 1
 
+# if count == 2:
+#     print("Prime")
+# else:
+#     print("Not a prime")
 
 
 
